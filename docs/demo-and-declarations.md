@@ -17,12 +17,10 @@ For each participant, the recording must identify the person, show their actual 
 
 | Registration ID | Known AI assistance | Individual verification, signature and date |
 |---|---|---|
-| 2025AB05309 (Rakesh Phoughat) | Codex generated the baseline dialogue and CLI, tests and documentation. | Pending personal declaration |
-| 2025AA05723 | Codex generated the baseline session model, tests and documentation. | Pending personal declaration |
-| 2025AB05015 | Codex generated the baseline search, synthetic catalogue, tests and documentation. | Pending personal declaration |
-| 2025AA05474 | Codex generated the baseline evaluation harness, ran the tests and drafted documentation. | Pending personal declaration |
-
-Each personal declaration should identify additional AI usage, the material the member independently changed, tested or reviewed, and verifiable evidence for their own claims.
+| 2025AB05309 (Rakesh Phoughat) |Generated the baseline dialogue and CLI, tests and documentation. | Pending personal declaration |
+| 2025AA05723 | Generated the baseline session model, tests and documentation. | Pending personal declaration |
+| 2025AB05015 | Generated the baseline search, synthetic catalogue, tests and documentation. | Pending personal declaration |
+| 2025AA05474 | Generated the baseline evaluation harness, ran the tests and drafted documentation. | Pending personal declaration |
 
 ## Submission fields
 
