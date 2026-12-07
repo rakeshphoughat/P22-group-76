@@ -35,4 +35,6 @@ The rule-based workflow covers L1–L3. A per-session state object provides L5 m
 
 ## Assignment package
 
-[The technical report](report/Group_PENDING_A1_PhaseI_Report.pdf) includes the project calculation, diagrams, implementation and test results. The filename contains `PENDING` because the official group ID was unavailable. [The demonstration and declaration sheet](docs/demo-and-declarations.md) contains the four-person recording outline and fields for verified participant evidence.
+Group 76. Coordinator: Rakesh Phoughat (2025AB05309).
+
+[The technical report](report/Group_76_A1_PhaseI_Report.pdf) includes the project calculation, diagrams, implementation and test results. [The demonstration and declaration sheet](docs/demo-and-declarations.md) contains the four-person recording outline and fields for verified participant evidence.
