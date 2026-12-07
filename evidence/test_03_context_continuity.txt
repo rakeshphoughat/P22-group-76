@@ -1,0 +1,16 @@
+Command arguments: ['-m', 'p22']
+Input lines: ['SQL practice for data analyst', 'What about interpreting charts?', '/context', '/quit']
+Exit status: 0
+
+STDOUT
+P22 Placement Preparation Resource Finder
+Ask for placement practice by role or skill. Roles: data analyst, backend developer, software engineer. Use /context to view your role and last successful skill, /reset to clear them, or /quit to exit.
+You: Practice resources for data analyst:
+- [R01] SQL joins and group summaries — Given orders and customers tables, write a LEFT JOIN and count orders per customer, including customers with zero orders.
+You: Practice resources for data analyst:
+- [R02] Chart interpretation drill — Sketch a monthly revenue chart for values 10, 12, 9 and 15. Identify the largest change and explain one limitation of the data.
+You: Role: data analyst
+Last successful skill request: What about interpreting charts?
+You: Session closed.
+
+STDERR

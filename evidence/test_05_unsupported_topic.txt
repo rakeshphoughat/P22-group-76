@@ -1,0 +1,11 @@
+Command arguments: ['-m', 'p22']
+Input lines: ['Show me quantum computing practice', '/quit']
+Exit status: 0
+
+STDOUT
+P22 Placement Preparation Resource Finder
+Ask for placement practice by role or skill. Roles: data analyst, backend developer, software engineer. Use /context to view your role and last successful skill, /reset to clear them, or /quit to exit.
+You: No catalogue skill recognized. Try SQL, charts, sorting, APIs, or another supported skill. Use /help for role names.
+You: Session closed.
+
+STDERR

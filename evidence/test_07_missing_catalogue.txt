@@ -1,0 +1,8 @@
+Command arguments: ['-m', 'p22', '--catalogue', '/var/folders/lg/cvts3tjn3zd2nf21fd4tdrh40000gn/T/tmpvxx9o2ur/missing.json']
+Input lines: []
+Exit status: 2
+
+STDOUT
+
+STDERR
+Could not load the resource catalogue: [Errno 2] No such file or directory: '/var/folders/lg/cvts3tjn3zd2nf21fd4tdrh40000gn/T/tmpvxx9o2ur/missing.json'

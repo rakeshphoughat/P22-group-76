@@ -1,0 +1,18 @@
+Command arguments: ['-m', 'p22']
+Input lines: ['backend developer', 'charts', '/reset', 'charts', '/quit']
+Exit status: 0
+
+STDOUT
+P22 Placement Preparation Resource Finder
+Ask for placement practice by role or skill. Roles: data analyst, backend developer, software engineer. Use /context to view your role and last successful skill, /reset to clear them, or /quit to exit.
+You: Practice resources for backend developer:
+- [R01] SQL joins and group summaries — Given orders and customers tables, write a LEFT JOIN and count orders per customer, including customers with zero orders.
+- [R03] Sorting and binary search exercise — Sort [9, 3, 7, 2], then trace binary search for 7 and for an absent value. Explain the complexity of each step.
+- [R04] Database query and index drill — For a tasks table, write a query for open tasks ordered by due date and explain an index that could support it.
+You: No matching resources in the catalogue. Try a different skill or use /reset to clear the role filter.
+You: Session context cleared.
+You: Practice resources for all roles:
+- [R02] Chart interpretation drill — Sketch a monthly revenue chart for values 10, 12, 9 and 15. Identify the largest change and explain one limitation of the data.
+You: Session closed.
+
+STDERR
