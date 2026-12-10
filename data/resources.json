@@ -1,10 +1,189 @@
 [
-  {"id":"R01","title":"SQL joins and group summaries","summary":"Given orders and customers tables, write a LEFT JOIN and count orders per customer, including customers with zero orders.","roles":["data analyst","backend developer"],"concepts":["sql"]},
-  {"id":"R02","title":"Chart interpretation drill","summary":"Sketch a monthly revenue chart for values 10, 12, 9 and 15. Identify the largest change and explain one limitation of the data.","roles":["data analyst"],"concepts":["visualization"]},
-  {"id":"R03","title":"Sorting and binary search exercise","summary":"Sort [9, 3, 7, 2], then trace binary search for 7 and for an absent value. Explain the complexity of each step.","roles":["software engineer","backend developer"],"concepts":["sorting","searching"]},
-  {"id":"R04","title":"Database query and index drill","summary":"For a tasks table, write a query for open tasks ordered by due date and explain an index that could support it.","roles":["backend developer"],"concepts":["sql"]},
-  {"id":"R05","title":"REST endpoint design exercise","summary":"Design a read-only task lookup endpoint. Specify the success, invalid ID and missing task responses.","roles":["backend developer","software engineer"],"concepts":["api"]},
-  {"id":"R06","title":"Sampling and inference drill","summary":"Compare feedback from a voluntary survey with feedback from a random sample. Identify a likely source of bias.","roles":["data analyst"],"concepts":["statistics"]},
-  {"id":"R07","title":"Teamwork interview practice","summary":"Use situation, task, action and result to explain a time you resolved a disagreement on a technical project.","roles":["data analyst","backend developer","software engineer"],"concepts":["behavioral"]},
-  {"id":"R08","title":"Spreadsheet pivot-table exercise","summary":"Create six fictional sales rows with region and amount. Use a pivot table to total sales by region.","roles":["data analyst"],"concepts":["spreadsheets"]}
+  {
+    "id": "R01",
+    "title": "SQL joins and group summaries",
+    "summary": "Given orders and customers tables, write a LEFT JOIN and count orders per customer, including customers with zero orders.",
+    "roles": ["data analyst", "backend developer"],
+    "concepts": ["sql"],
+    "category": "interview",
+    "difficulty": "beginner",
+    "source": "Permitted Interview Bank",
+    "permitted": true
+  },
+  {
+    "id": "R02",
+    "title": "Chart interpretation drill",
+    "summary": "Sketch a monthly revenue chart for values 10, 12, 9 and 15. Identify the largest change and explain one limitation of the data.",
+    "roles": ["data analyst"],
+    "concepts": ["visualization"],
+    "category": "interview",
+    "difficulty": "beginner",
+    "source": "Permitted Interview Bank",
+    "permitted": true
+  },
+  {
+    "id": "R03",
+    "title": "Sorting and binary search exercise",
+    "summary": "Sort [9, 3, 7, 2], then trace binary search for 7 and for an absent value. Explain the complexity of each step.",
+    "roles": ["software engineer", "backend developer"],
+    "concepts": ["sorting", "searching"],
+    "category": "interview",
+    "difficulty": "beginner",
+    "source": "Permitted Interview Bank",
+    "permitted": true
+  },
+  {
+    "id": "R04",
+    "title": "Database query and index drill",
+    "summary": "For a tasks table, write a query for open tasks ordered by due date and explain an index that could support it.",
+    "roles": ["backend developer"],
+    "concepts": ["sql"],
+    "category": "interview",
+    "difficulty": "intermediate",
+    "source": "Permitted Interview Bank",
+    "permitted": true
+  },
+  {
+    "id": "R05",
+    "title": "REST endpoint design exercise",
+    "summary": "Design a read-only task lookup endpoint. Specify the success, invalid ID and missing task responses.",
+    "roles": ["backend developer", "software engineer"],
+    "concepts": ["api"],
+    "category": "interview",
+    "difficulty": "intermediate",
+    "source": "Permitted Interview Bank",
+    "permitted": true
+  },
+  {
+    "id": "R06",
+    "title": "Sampling and inference drill",
+    "summary": "Compare feedback from a voluntary survey with feedback from a random sample. Identify a likely source of bias.",
+    "roles": ["data analyst"],
+    "concepts": ["statistics"],
+    "category": "interview",
+    "difficulty": "intermediate",
+    "source": "Permitted Interview Bank",
+    "permitted": true
+  },
+  {
+    "id": "R07",
+    "title": "Teamwork interview practice",
+    "summary": "Use situation, task, action and result to explain a time you resolved a disagreement on a technical project.",
+    "roles": ["data analyst", "backend developer", "software engineer"],
+    "concepts": ["behavioral"],
+    "category": "interview",
+    "difficulty": "beginner",
+    "source": "Permitted Interview Bank",
+    "permitted": true
+  },
+  {
+    "id": "R08",
+    "title": "Spreadsheet pivot-table exercise",
+    "summary": "Create six fictional sales rows with region and amount. Use a pivot table to total sales by region.",
+    "roles": ["data analyst"],
+    "concepts": ["spreadsheets"],
+    "category": "interview",
+    "difficulty": "beginner",
+    "source": "Permitted Interview Bank",
+    "permitted": true
+  },
+  {
+    "id": "R09",
+    "title": "Quantitative aptitude: percentages, ratios, and profit-loss",
+    "summary": "Solve five placement aptitude problems covering successive percentage changes, ratio mixtures, and margin calculations.",
+    "roles": ["data analyst", "backend developer", "software engineer"],
+    "concepts": ["quantitative"],
+    "category": "aptitude",
+    "difficulty": "beginner",
+    "source": "Permitted Aptitude Bank",
+    "permitted": true
+  },
+  {
+    "id": "R10",
+    "title": "Quantitative aptitude: time, speed, distance, and work",
+    "summary": "Practice relative speed, pipes and cisterns, and combined work-rate problems commonly tested in campus aptitude rounds.",
+    "roles": ["software engineer", "backend developer", "data analyst"],
+    "concepts": ["quantitative"],
+    "category": "aptitude",
+    "difficulty": "intermediate",
+    "source": "Permitted Aptitude Bank",
+    "permitted": true
+  },
+  {
+    "id": "R11",
+    "title": "Logical reasoning: number series and deductive puzzles",
+    "summary": "Identify missing terms in mixed arithmetic-geometric progressions and evaluate two-premise deductive syllogisms.",
+    "roles": ["software engineer", "backend developer", "data analyst"],
+    "concepts": ["logical_reasoning"],
+    "category": "aptitude",
+    "difficulty": "beginner",
+    "source": "Permitted Aptitude Bank",
+    "permitted": true
+  },
+  {
+    "id": "R12",
+    "title": "Logical reasoning: data sufficiency and seating arrangements",
+    "summary": "Determine whether two statements suffice to answer a quantitative constraint and solve a circular seating constraint puzzle.",
+    "roles": ["data analyst", "software engineer", "backend developer"],
+    "concepts": ["logical_reasoning"],
+    "category": "aptitude",
+    "difficulty": "intermediate",
+    "source": "Permitted Aptitude Bank",
+    "permitted": true
+  },
+  {
+    "id": "R13",
+    "title": "Verbal aptitude: reading comprehension and critical reasoning",
+    "summary": "Read a short technical passage, infer the author's main claim, and identify assumptions and sentence-correction errors.",
+    "roles": ["data analyst", "backend developer", "software engineer"],
+    "concepts": ["verbal"],
+    "category": "aptitude",
+    "difficulty": "beginner",
+    "source": "Permitted Aptitude Bank",
+    "permitted": true
+  },
+  {
+    "id": "R14",
+    "title": "Algorithms: hash maps, two pointers, and sliding window",
+    "summary": "Find the longest substring without repeating characters and explain how a frequency map reduces time complexity to linear.",
+    "roles": ["software engineer", "backend developer"],
+    "concepts": ["algorithms"],
+    "category": "interview",
+    "difficulty": "intermediate",
+    "source": "Permitted Interview Bank",
+    "permitted": true
+  },
+  {
+    "id": "R15",
+    "title": "System design: caching, rate limiting, and API pagination",
+    "summary": "Design a read-heavy service layer with token-bucket rate limiting, cache invalidation, and cursor-based pagination.",
+    "roles": ["backend developer", "software engineer"],
+    "concepts": ["system_design", "api"],
+    "category": "interview",
+    "difficulty": "advanced",
+    "source": "Permitted Interview Bank",
+    "permitted": true
+  },
+  {
+    "id": "R16",
+    "title": "Analytical SQL: window functions and cohort retention",
+    "summary": "Compute rolling 7-day active users and rank top products per category using ROW_NUMBER and SUM OVER partitions.",
+    "roles": ["data analyst"],
+    "concepts": ["sql", "statistics"],
+    "category": "interview",
+    "difficulty": "intermediate",
+    "source": "Permitted Interview Bank",
+    "permitted": true
+  },
+  {
+    "id": "R99",
+    "title": "Unpermitted external leak archive",
+    "summary": "Restricted proprietary interview dump excluded from indexing.",
+    "roles": ["software engineer"],
+    "concepts": ["algorithms"],
+    "category": "interview",
+    "difficulty": "advanced",
+    "source": "Restricted External Source",
+    "permitted": false
+  }
 ]

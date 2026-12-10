@@ -1,40 +1,55 @@
 # P22 Placement Preparation Resource Finder
 
-A Python terminal assistant that finds practice exercises by role or skill and retains the user's target role across turns. The catalogue contains eight synthetic exercises. The app runs offline on Python 3.10 or later using only the standard library.
+A Python terminal assistant that indexes permitted aptitude and interview resources in **SQLite** and **FAISS**, searches by role or skill, persists student goals across sessions, and provides **skill-gap analysis** with prioritized practice recommendations.
+
+## Features
+
+- **Permitted Resource Indexing**: Loads `data/resources.json` (`R01`–`R16` across aptitude and interview categories), skips unpermitted entries (`permitted: false`, e.g., `R99`), syncs permitted records into SQLite, and builds a normalized dense vector index in FAISS (`faiss.IndexFlatIP`).
+- **Role & Semantic Search (L6)**: Filters by target role (`data analyst`, `backend developer`, `software engineer`) and ranks permitted resources using FAISS vector similarity + concept overlap.
+- **Persistent Student Goal Memory (L5)**: Stores target role, goal notes, known skills, weak areas, completed resource IDs, and interaction history in SQLite (`data/p22.db` by default, configurable via `--db` and `--profile`).
+- **Skill-Gap Analysis & Recommendations**: `/gap` (or `"what should I practice next"`) compares the student's known/completed and weak skills against the target role's competency matrix and recommends prioritized uncompleted aptitude and interview exercises.
+
+## Setup
+
+```sh
+pip install -r requirements.txt
+```
 
 ## Run
 
 From this directory, run:
 
 ```sh
-python3 -m p22
+python -m p22
 ```
 
-Try these turns in the same session:
+Optional flags:
+
+- `--catalogue PATH` — custom JSON catalogue following the `data/resources.json` schema.
+- `--db PATH` — SQLite database path (defaults to `data/p22.db`, or `P22_DB_PATH` env var; use `:memory:` for ephemeral runs).
+- `--profile ID` — student profile ID inside SQLite (defaults to `default`).
+- `--faiss-index PATH` — optional path to save the built FAISS index file.
+
+Example session:
 
 ```text
-I want SQL practice for a data analyst role
+/goal data analyst preparing for campus placements
+/skills sql
+/weak statistics
+/done R01
+/gap
 What about interpreting charts?
 /context
-Switch to backend developer for database practice
 /quit
 ```
 
-The first query returns R01. The chart follow-up returns R02 under the remembered data analyst role. The switch enables backend resources such as R04. Use `/help` for roles and commands and `/reset` to clear the active session. Use `python3 -m p22 --catalogue PATH` to supply a catalogue with the same schema as `data/resources.json`.
+Use `/help` for supported roles and commands (`/goal`, `/skills`, `/weak`, `/done`, `/gap`, `/stats`, `/context`, `/reset`, `/quit`).
 
 ## Reproduce the evaluation
 
 ```sh
-python3 -m unittest discover -v
-P22_EVIDENCE_DIR=evidence python3 -m unittest discover -v
+python -m unittest discover -v
+P22_EVIDENCE_DIR=evidence python -m unittest discover -v
 ```
 
-Each integration test launches the actual CLI. The second command records its submitted input lines, stdout, stderr and exit status. See [the design and evaluation notes](docs/phase-i.md) for scenario expectations and limitations, and [the participant work packages](CONTRIBUTIONS.md) for ownership and demo assignments.
-
-The rule-based workflow covers L1–L3. A per-session state object provides L5 memory. The L6 index maps phrases to shared concepts and ranks catalogue records by concept overlap after role filtering. The approach is appropriate for the small controlled catalogue and has no API charges or model startup. Vocabulary coverage is limited to the concepts and aliases in the index.
-
-## Assignment package
-
-Group 76. Coordinator: Rakesh Phoughat (2025AB05309).
-
-[The technical report](report/Group_76_A1_PhaseI_Report.pdf) includes the project calculation, diagrams, implementation and test results. [The demonstration and declaration sheet](docs/demo-and-declarations.md) contains the four-person recording outline and fields for verified participant evidence.
+Each integration test launches the CLI in an isolated temporary SQLite database. See [the design and evaluation notes](docs/phase-i.md) for the Phase I baseline notes and [the participant work packages](CONTRIBUTIONS.md) for ownership assignments.
